@@ -1,8 +1,8 @@
 ## Welcome to the Langage-RM wiki!
 
-Langage rm 
+    Langage rm 
 
-Welcome to the first version of Langage RM.
+Welcome to the first version of **Langage RM**.
 
 First version.
 
