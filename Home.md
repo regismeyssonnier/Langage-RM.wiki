@@ -6,4 +6,4 @@ Welcome to the first version of **Langage RM**.
 
 First version.
 
-## DOCUMENTATION in regis.rtf
+### DOCUMENTATION in regis.rtf
