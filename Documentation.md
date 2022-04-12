@@ -1,4 +1,9 @@
 ## DOCUMENTATION
+
+## 1. Example 💯 
+
+This is an **example** of the ability of the _**code**_. 👍 
+
 ```c++
     module regis meysso : // module
 
