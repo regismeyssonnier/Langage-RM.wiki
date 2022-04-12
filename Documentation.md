@@ -88,6 +88,7 @@ This is an **example** of the ability of the _**code**_. 👍
 
 
     end
+```
 
 ## 2. Output
 
