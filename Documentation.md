@@ -88,3 +88,11 @@ This is an **example** of the ability of the _**code**_. 👍
 
 
     end
+
+## 2. Output
+
+This is the output of the program. (_**match**_ the file **regis.rm** in the repository).
+
+
+![cmd](https://user-images.githubusercontent.com/67794100/163052511-5bac059b-18ae-49a1-ba1b-7864b058743b.jpg)
+
