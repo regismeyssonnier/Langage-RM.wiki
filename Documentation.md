@@ -81,6 +81,12 @@ This is an **example** of the ability of the _**code**_. 👍
 		add rm--a 1;
 		print ---------------;
 	endwhile:
+
+        int ff 1
+	int mm 2
+	if: ff < mm
+		print inf;
+	endif:
 	
     return:
 
