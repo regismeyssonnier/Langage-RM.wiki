@@ -1,6 +1,6 @@
 ## Welcome to the Langage-RM wiki! ✌️ 
 
-## 1. Langage RM
+## 1. Langage RM 📲 
 
     Langage rm 
 
@@ -13,4 +13,4 @@ First version.
 
 ## 3. Documentation 📜 
 
-### DOCUMENTATION in regis.rtf
+***DOCUMENTATION*** in regis.rtf or here [**Doc**](https://github.com/regismeyssonnier/Langage-RM/wiki/Documentation)
